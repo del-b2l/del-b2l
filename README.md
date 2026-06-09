@@ -25,11 +25,11 @@
 </p>
 
 <p align="center">
-  <span>
+  <samp>
      👩🏻‍🎓 compsci junior @ < FAST NUCES ><br/>
-     🎮 my interests: cats, game dev and the like
+     🎮 my interests: video games, game dev <br/>and retro game art / sound design
        <br/><br/>
-</span>
+  </samp>
 </p>
 
 <p align="center">
@@ -40,13 +40,24 @@
 
 <p align="center">
   <samp>
-    <img src="https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white">  <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white">  <img src="https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54"> <br/> <img src="https://img.shields.io/badge/react-%2320232a.svg?logo=react&logoColor=%2361DAFB">  <img src="https://img.shields.io/badge/javascript-yellow?logo=javascript&logoColor=f5f5f5">
+    <img src="https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white">  <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white">  <img src="https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54"> <br/> 
+    <img src="https://img.shields.io/badge/react-%2320232a.svg?logo=react&logoColor=%2361DAFB"> <img src="https://img.shields.io/badge/javascript-yellow?logo=javascript&logoColor=f5f5f5"> <br/> 
+    <img src="https://img.shields.io/badge/godot-478CBF?logo=godotengine&logoColor=fff&style=flat"> <img src="https://img.shields.io/badge/aseprite-272727?logo=aseprite&logoColor=fff&style=flat">
   </samp>
 </p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/c5d7d9f1-0901-4673-9bc5-4d6f0afd4a80" width="40">
-  <br/><br/><br/>
+  <br/><br/>
+</p>
+
+<p align="center">
+  <samp>
+    <b>stuff i'm into this summer:</b> <br/>
+    ★ (retro) game AI: <a href="https://link.springer.com/article/10.1023/A:1010042522104">Creatures</a> <br/>
+    ★ evil <a href="https://puppetcombo.com/">puppet combo</a> games <br/>
+    ★ low poly / ps1-ish graphics
+  </samp>
 </p>
 
 <p align="center">
@@ -55,7 +66,7 @@
 
 <p align="center">
   <samp>
-    contact me @ <b><a href="mailto:batoolkazmi@proton.me">batoolkazmi@proton.me</a></b>
+    reach out to me @ <b><a href="mailto:b4t001k@gmail.me">b4t001k@gmail.com</a>!</b>
   </samp>
 </p>
 
