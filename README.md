@@ -1,35 +1,46 @@
 <p align="center">
-  <picture><img src="https://github.com/user-attachments/assets/e5e94a49-0ad0-4052-aaa9-d8717228e358" alt="mew" width="50"></picture>
-  <picture><img src="https://github.com/user-attachments/assets/7281806e-671a-419a-8fc3-be3001d02a36" alt="mew" width="50"></picture>
-  <picture><img src="https://github.com/user-attachments/assets/6eac4a7c-2695-4f64-88dd-d93a3562da85" alt="mew" width="50"></picture>
+  <picture><img src="https://github.com/user-attachments/assets/12600f5b-a3f0-4971-a7d1-b2cb5c9ff35d" alt="mew" width="50"></picture>
+  <picture><img src="https://github.com/user-attachments/assets/ba4eb4e4-79a2-465f-86aa-e26d99bc43dc" alt="mew" width="50"></picture>
+  <picture><img src="https://github.com/user-attachments/assets/cc76e6b0-4cb3-4568-ab12-7adfa31016e8" alt="mew" width="50"></picture>
 </p>
 
-<h3 align="center">⭐ hi, i'm batool! 🍥</h3>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=42&duration=1&pause=99999&color=F9A9C9&background=00000000&center=false&vCenter=true&width=600&height=60&lines=i'm+batool+kazmi" alt="i'm batool kazmi" />
 
-<p align="center">
-  <picture><img src="https://github.com/user-attachments/assets/6b40a9cb-0036-471e-90ba-ff89adf9d61c" alt="" width="175"></picture>
+computer science, intelligent systems, and the occasional game
+
+[email](mailto:b4t001k@gmail.com) &nbsp;&nbsp; [linkedin](https://linkedin.com/sbkazmi) &nbsp;&nbsp; [discord](https://discord.com/users/577839143921385473)
+
+<img align="right" width="260" alt="" src="https://github.com/user-attachments/assets/6b40a9cb-0036-471e-90ba-ff89adf9d61c">
+
+&gt; currently working on: a stock forecasting model for the Pakistan Stock Exchange—my final year project!!!
+
+i'm a final-year computer science student at FAST-NUCES, Karachi. i'm interested in artificial intelligence, machine learning, and the ways we can use computational approaches to understand and solve problems.
+
+i enjoy working across the stack, but i'm particularly drawn to the thinking behind the software: exploring an idea, figuring out how to approach it, and turning it into something that actually works. lately, a lot of that has involved machine learning and intelligent systems.
+
+outside my uni grind, i have a soft spot for video games and the systems behind them. i'm especially interested in game AI, experimental mechanics, and the visual language of older games—think low-poly environments, ps1-era graphics, and the old pokemon games.
+
+**work experience**
+
+dean's office, FAST-NUCES · AI/ML intern <br>
+building a tool that helps students check how their previous transcripts and study plans fit into a new degree program.
+
+**on my reading list rn**
+
+papers on artificial life, evolutionary computation, game AI and intelligent agents.
+
+- [Creatures: Entertainment Software Agents with Artificial Life](https://www.researchgate.net/publication/226997131_Creatures_Entertainment_Software_Agents_with_Artificial_Life)
+- [Evolving Virtual Creatures](https://www.karlsims.com/papers/siggraph94.pdf)
+- [PolyWorld: Life in a New Context](https://shinyverse.org/larryy/Yaeger.ALife3.pdf)
+- [Generative Agents](https://arxiv.org/abs/2304.03442)
+
+<br>
+
+<p>
+  <picture><img src="https://komarev.com/ghpvc/?username=b2lie&label=stalkers&color=d9a0b3&style=flat-square" alt="profile views"></picture>
 </p>
 
-```text
-Sparkling seal, golden Friday :pink_heart:.•*✧｡* ♪
- ｡.:*･゜ﾟ･*:.｡
-:ﾟ ˙꒳ ˙  つ　３
- ﾟ*:.｡. .｡.:*･:ﾟ
-
-  batool@fast-nuces:~$ whoami
-  > final year cs student in karachi (class of 2027)
-  > full-stack dev who builds web apps + ai tools
-  > ai/ml intern at the dean's office, fast-nuces
-  > video games, game dev, retro game art + sound design
-
-  batool@fast-nuces:~$ ls ./work
-  nexus/   dotty/   psx-forecasting/   flame-in-freefall/
-
-  batool@fast-nuces:~$ cat now.txt
-  > fyp: forecasting psx stocks
-  > dotty: an ai helper inside the godot editor
-  > open to internships + new-grad roles
-```
+<br clear="both">
 
 <p align="center">
   <picture><img src="https://github.com/user-attachments/assets/c5d7d9f1-0901-4673-9bc5-4d6f0afd4a80" alt="" width="40"></picture>
@@ -59,13 +70,6 @@ Sparkling seal, golden Friday :pink_heart:.•*✧｡* ♪
   <picture><img src="https://img.shields.io/badge/hugging%20face-f4b6c2?logo=huggingface&logoColor=5a3a31" alt="hugging face"></picture>
   <picture><img src="https://img.shields.io/badge/godot-f4b6c2?logo=godotengine&logoColor=5a3a31" alt="godot"></picture>
   <picture><img src="https://img.shields.io/badge/aseprite-f4b6c2?logo=aseprite&logoColor=5a3a31" alt="aseprite"></picture>
-</p>
-
-<p align="center">
-  <b>stuff i'm into</b><br>
-  ★ (retro) game AI: <a href="https://link.springer.com/article/10.1023/A:1010042522104">Creatures</a><br>
-  ★ evil <a href="https://puppetcombo.com/">puppet combo</a> games<br>
-  ★ low poly / ps1-ish graphics
 </p>
 
 <p align="center">
